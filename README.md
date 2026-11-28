@@ -2,7 +2,9 @@
 
 I'm a former software engineer turned coach who is building a content platform.
 
-I’m especially interested in the intersection between exercise/nutrition/recovery, marketing/sales and communication/psychology framework such that it makes the process of health/peformance improvement and harm reduction transition from what can fee like an overwhelming, neverending, unwinnable void into a compassionate, wisdom focused process of understanding marked by discernable improvement and marketed in such a way that it sells itself.
+I’m especially interested in the intersection between exercise/nutrition/recovery, marketing/sales and frameworks of communication/psychology. 
+
+In particular, a processes that communicates and inform us about about changes to health/peformance and harm reduction, converting them from what can fee like an overwhelming, neverending and unwinnable void into a compassionate, wisdom focused process of understanding marked by discernable predefined milestones and marketed in such a way that it sells itself.
 
 I'm inspired by my exposure and interaction with scientific and buddhist writings and lines of inquiry.
 
