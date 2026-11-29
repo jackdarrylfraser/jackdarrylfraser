@@ -1,6 +1,6 @@
 ## Hi, I'm Jack
 
-I'm a former software engineer who is building a content platform in my free time.
+I'm a former software engineer and coach turned course creator who is building a course content and platform in my free time.
 
 I’m interested in the intersection between exercise/nutrition/recovery, marketing/sales and frameworks of communication/psychology. 
 
